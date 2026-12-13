@@ -1,0 +1,19 @@
+
+{
+  "id": "./",
+  "name": "رافالا - RAFALA",
+  "short_name": "رافالا",
+  "description": "منصة تنسيق وحجز خدمات المناسبات",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF6EF",
+  "theme_color": "#5D1B32",
+  "categories": [
+    "lifestyle",
+    "shopping"
+  ]
+}
