@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5D1B32">
+  <meta name="description" content="رافالا - خططي لمناسبتك واجمعي خدماتها في مكان واحد.">
+  <title>رافالا | RAFALA</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700;800&family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a class="logo" href="#">
+      <span class="logo-mark">R</span>
+      <span>
+        <strong>رافالا</strong>
+        <small>R A F A L A</small>
+      </span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#occasions">المناسبات</a>
+      <a href="#services">الخدمات</a>
+      <a href="#providers">مقدمو الخدمات</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+
+    <button class="btn btn-primary" id="startPlanning">
+      خططي لمناسبتك
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">لحظات تستحق أن تُروى</span>
+
+        <h1>
+          مناسبتك أجمل<br>
+          <span>مع رافالا</span>
+        </h1>
+
+        <p>
+          اكتشفي مزودي الخدمات، اختاري التفاصيل التي تحبينها،
+          واجمعي كل احتياجات مناسبتك في مكان واحد.
+        </p>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroPlanning">
+            ابدئي التخطيط
+          </button>
+          <a class="btn btn-outline" href="#services">
+            اكتشفي الخدمات
+          </a>
+        </div>
+
+        <div class="hero-note">
+          ✦ نبدأ من القصيم، ونحتفل معك بكل التفاصيل
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="art-circle">
+          <span class="art-flower">✿</span>
+          <span class="art-star">✧</span>
+          <div class="art-label">
+            <strong>Make it memorable</strong>
+            <small>كل فرحة لها تفاصيلها</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container feature-grid">
+      <div>✧ <strong>كل الخدمات</strong><small>في مكان واحد</small></div>
+      <div>♡ <strong>اختيارات متنوعة</strong><small>حسب مدينتك وميزانيتك</small></div>
+      <div>✦ <strong>تخطيط أسهل</strong><small>من الفكرة إلى المناسبة</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="occasions">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">لكل لحظة حكاية</span>
+        <h2>ما المناسبة التي نحتفل بها؟</h2>
+        <p>اختاري نوع مناسبتك لنبدأ ترتيب التفاصيل.</p>
+      </div>
+
+      <div class="occasion-grid" id="occasionGrid">
+        <button class="occasion-card" data-occasion="خطوبة وملكة">
+          <span>💍</span><strong>خطوبة وملكة</strong>
+        </button>
+        <button class="occasion-card" data-occasion="زواج">
+          <span>🤍</span><strong>زواج</strong>
+        </button>
+        <button class="occasion-card" data-occasion="مواليد">
+          <span>🧸</span><strong>مواليد</strong>
+        </button>
+        <button class="occasion-card" data-occasion="تخرج ونجاح">
+          <span>🎓</span><strong>تخرج ونجاح</strong>
+        </button>
+        <button class="occasion-card" data-occasion="عيد ميلاد">
+          <span>🎂</span><strong>عيد ميلاد</strong>
+        </button>
+        <button class="occasion-card" data-occasion="مناسبات عائلية">
+          <span>🏡</span><strong>مناسبات عائلية</strong>
+        </button>
+        <button class="occasion-card" data-occasion="حفلات أطفال">
+          <span>🎈</span><strong>حفلات أطفال</strong>
+        </button>
+        <button class="occasion-card" data-occasion="مناسبة أخرى">
+          <span>✨</span><strong>مناسبة أخرى</strong>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="services">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">اختاري تفاصيلك</span>
+        <h2>كل ما تحتاجه مناسبتك</h2>
+        <p>اكتشفي فئات الخدمات المتنوعة.</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card"><span>🌸</span><h3>الورد والتنسيق</h3><p>بوكيهات وتنسيق الطاولات.</p></article>
+        <article class="service-card"><span>🎀</span><h3>الديكور والكوش</h3><p>خلفيات وكوش وبالونات.</p></article>
+        <article class="service-card"><span>🍰</span><h3>الكيك والحلويات</h3><p>كيك وحلويات وتوزيعات.</p></article>
+        <article class="service-card"><span>☕</span><h3>الضيافة والقهوة</h3><p>قهوة وبوفيه وخدمات تقديم.</p></article>
+        <article class="service-card"><span>📸</span><h3>التصوير</h3><p>تصوير فوتوغرافي وفيديو.</p></article>
+        <article class="service-card"><span>🏛️</span><h3>القاعات والاستراحات</h3><p>أماكن للاحتفالات والمناسبات.</p></article>
+        <article class="service-card"><span>🎁</span><h3>الهدايا والتوزيعات</h3><p>تغليف وتوزيعات مخصصة.</p></article>
+        <article class="service-card"><span>🎤</span><h3>الترفيه والفعاليات</h3><p>أنشطة وتجارب تفاعلية.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container planning-banner">
+      <div>
+        <span class="eyebrow">مناسبتك تبدأ بفكرة</span>
+        <h2>خلينا نرتبها مع بعض</h2>
+        <p>حددي المدينة والتاريخ والميزانية والخدمات التي تحتاجينها.</p>
+      </div>
+      <button class="btn btn-light" id="bannerPlanning">ابدئي الآن ←</button>
+    </div>
+  </section>
+
+  <section class="section" id="providers">
+    <div class="container provider-section">
+      <div class="provider-art">✧</div>
+      <div>
+        <span class="eyebrow">لمقدمي الخدمات</span>
+        <h2>انضموا إلى مجتمع رافالا</h2>
+        <p>
+          اعرضوا أعمالكم وباقاتكم، واستقبلوا طلبات العملاء،
+          وعرّفوا الجميع بخدماتكم في القصيم.
+        </p>
+        <a class="btn btn-primary"
+           href="https://wa.me/966548572750?text=أرغب%20بالانضمام%20كمزود%20خدمة%20لرافالا"
+           target="_blank" rel="noopener">
+          طلب الانضمام عبر واتساب
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft" id="contact">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">نحن بالقرب منك</span>
+        <h2>تواصلي معنا</h2>
+        <p>اختاري القسم المناسب وسنتواصل معك عبر واتساب.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div>
+            <strong>الاستفسارات وخدمة العملاء</strong>
+            <p>0549488214</p>
+          </div>
+          <a class="whatsapp"
+             href="https://wa.me/966549488214?text=مرحباً%20رافالا،%20لدي%20استفسار"
+             target="_blank" rel="noopener">واتساب ↗</a>
+        </div>
+
+        <div class="contact-card">
+          <div>
+            <strong>التثبيت والحجوزات</strong>
+            <p>0548572750</p>
+          </div>
+          <a class="whatsapp"
+             href="https://wa.me/966548572750?text=مرحباً%20رافالا،%20أرغب%20بالحجز"
+             target="_blank" rel="noopener">واتساب ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-logo">رافالا <span>RAFALA</span></div>
+    <p>كل تفاصيل مناسبتك، في مكان واحد.</p>
+    <small>© <span id="year"></span> RAFALA. جميع الحقوق محفوظة.</small>
+  </div>
+</footer>
+
+<div class="modal" id="planningModal" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" id="closeModal" aria-label="إغلاق">×</button>
+
+    <span class="eyebrow">ابدئي رحلتك مع رافالا</span>
+    <h2>خططي لمناسبتك</h2>
+    <p class="modal-intro">أرسلي التفاصيل الأولية لفريق الحجوزات.</p>
+
+    <form id="planningForm">
+      <label>الاسم
+        <input name="name" required placeholder="اكتبي اسمك">
+      </label>
+
+      <label>رقم الجوال
+        <input name="phone" required inputmode="tel" placeholder="05xxxxxxxx">
+      </label>
+
+      <label>نوع المناسبة
+        <select name="occasion" id="formOccasion" required>
+          <option value="">اختاري المناسبة</option>
+          <option>خطوبة وملكة</option>
+          <option>زواج</option>
+          <option>مواليد</option>
+          <option>تخرج ونجاح</option>
+          <option>عيد ميلاد</option>
+          <option>مناسبات عائلية</option>
+          <option>حفلات أطفال</option>
+          <option>مناسبة أخرى</option>
+        </select>
+      </label>
+
+      <label>المدينة
+        <select name="city" required>
+          <option value="">اختاري المدينة</option>
+          <option>بريدة</option>
+          <option>عنيزة</option>
+          <option>الرس</option>
+          <option>البكيرية</option>
+          <option>المذنب</option>
+          <option>البدائع</option>
+          <option>رياض الخبراء</option>
+          <option>الأسياح</option>
+          <option>عيون الجواء</option>
+          <option>الشماسية</option>
+          <option>النبهانية</option>
+          <option>ضرية</option>
+          <option>عقلة الصقور</option>
+          <option>دخنة</option>
+          <option>مدينة أخرى في القصيم</option>
+        </select>
+      </label>
+
+      <label>تاريخ المناسبة
+        <input type="date" name="date">
+      </label>
+
+      <label>عدد الضيوف
+        <input type="number" name="guests" min="1" placeholder="مثلاً 100">
+      </label>
+
+      <label>الميزانية المتوقعة
+        <select name="budget">
+          <option value="">اختياري</option>
+          <option>أقل من 1000 ريال</option>
+          <option>1000 إلى 3000 ريال</option>
+          <option>3000 إلى 5000 ريال</option>
+          <option>5000 إلى 10000 ريال</option>
+          <option>أكثر من 10000 ريال</option>
+          <option>أحتاج مساعدة في تحديد الميزانية</option>
+        </select>
+      </label>
+
+      <label>تفاصيل إضافية
+        <textarea name="details" placeholder="اكتبي الخدمات أو الثيم الذي تفكرين به"></textarea>
+      </label>
+
+      <button class="btn btn-primary form-submit" type="submit">
+        إرسال التفاصيل عبر واتساب
+      </button>
+    </form>
+
+    <small class="form-note">
+      هذا طلب تواصل أولي وليس حجزاً مؤكداً أو عملية دفع.
+    </small>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
